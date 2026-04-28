@@ -1,0 +1,37 @@
+*{
+    margin: 2;
+    padding: 0;
+
+}
+h1,h2{
+    text-align: center;
+    background-color: rgb(65, 65, 220); color: rgb(232, 230, 230);
+    
+}
+p,ul,ol{
+    color: white;
+    font-size: 18px;
+    border: 2px solid rgb(227, 9, 9);
+    
+
+}
+/*hhhhhh*/
+body{
+    background-image: url("image bg.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-attachment: fixed;
+
+}
+form{
+    color: white;
+    tab-size: 14px;
+}
+div{
+    height: 300px;
+    width: 300px;
+    border: 5px solid rgb(236, 11, 11);
+    border-bottom: 10px solid white;
+}
